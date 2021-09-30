@@ -5,6 +5,7 @@
 * /capeao/savar - Api responsavel por expor a forma de salvar um campeão
 * Serviço com as regras de negocio de salvar campão (não invoca nada de salvar)
 * Salvando o campeão no banco
+* Banco de dados deixou de ser em memoria para ser em arquivo embarcado.
 
 
 ## JEDI VS SITH
