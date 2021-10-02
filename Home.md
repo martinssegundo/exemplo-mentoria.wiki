@@ -7,6 +7,10 @@
 * Salvando o campeão no banco
 * Banco de dados deixou de ser em memoria para ser em arquivo embarcado.
 
+## Próxima aula:
+* Crud do tipo de campeão
+* Alteração cadastro campeão para incluir tipo
+* Testes unitários dos serviços 
 
 ## JEDI VS SITH
 # Descrição
