@@ -1,16 +1,9 @@
 ### Exemplo de código incremental para Servidor Programadores Java
 
-
-## Até o momento implementado:
-* /capeao/savar - Api responsavel por expor a forma de salvar um campeão
-* Serviço com as regras de negocio de salvar campão (não invoca nada de salvar)
-* Salvando o campeão no banco
-* Banco de dados deixou de ser em memoria para ser em arquivo embarcado.
-
 ## Próxima aula:
-* Crud do tipo de campeão
-* Alteração cadastro campeão para incluir tipo
-* Testes unitários dos serviços 
+* Adicionar nível as especificações de campeão 
+* Criar caso de uso de buscar por níveis próximo
+* IMPLEMENTAÇÃO VIA TDD
 
 ## JEDI VS SITH
 # Descrição
@@ -34,6 +27,7 @@ Habilidades com o Sabre de Luz
 Afinidade com a força
 
 # Atributos iniciais Jedi
+Nível -> 1
 HP -> 100
 Força Física -> 5
 Mental -> 10
@@ -42,6 +36,7 @@ Habilidades com Sabre de Luz -> 5
 Afinidade com a força -> 5
 
 # Atributos iniciais Sith
+Nível -> 1
 HP -> 150
 Força Física -> 10
 Mental -> 5
@@ -91,7 +86,7 @@ Como conseguir os itens
 Os itens são recebidos da seguinte maneira: Quando um jogador ganhar um duelo ele vai randomicamente ganhar uma recompensa que pode ser um item ou nenhum dos itens, a proporção estará distribuída da seguinte maneira: Comuns: 30% Raros: 10% Ultra raros: 1%
 
 # Duelo
-Os personagens perão procurar por combates aleatoriamente e com base nos atributos eles duelarão e o resulta será dado com o seguinte calculo:
+Os personagens perão procurar por combates aleatoriamente (com base no nível do personagem) e com base nos atributos eles duelarão e o resulta será dado com o seguinte calculo:
 
 Dano de ataque = (Força Física + Habilidades com Sabre de Luz + Mental) * Afinidade com a força Defesa = (Força Física + Previsão) * Afinidade com a força
 
